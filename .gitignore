@@ -1,0 +1,54 @@
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Node/frontend dependencies and build output (if added later)
+node_modules/
+.npm/
+.next/
+.nuxt/
+coverage/
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local AI agent/editor configuration
+.agents/
+.claude/
