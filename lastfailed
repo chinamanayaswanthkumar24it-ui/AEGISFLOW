@@ -1,0 +1,7 @@
+{
+  "tests/test_ecommerce.py": true,
+  "tests/test_healthcare.py": true,
+  "tests/test_model_config.py": true,
+  "tests/test_offline_mode.py": true,
+  "tests/test_risk_analyzer.py": true
+}
